@@ -97,3 +97,16 @@ Ce qui reste possible :
 2. Attendre l'analyse HLA que les auteurs disent vouloir refaire, avec un typage imputé pour les cas et les témoins ensemble.
 3. Passer par une personne employée d'un établissement de recherche, qui ferait la demande en son nom.
 
+
+## Réponse de Chris Ponting (2026-11-23)
+
+L'auteur correspondant a répondu directement, et renvoyé au tableau supplémentaire S7 (analyse GWAS‑1) de la
+prépublication, où se lisent les associations d'allèles HLA : <https://www.medrxiv.org/content/10.1101/2025.08.06.25333109v1.supplementary-material>.
+La page des annexes refuse les programmes (erreur 403) ; le porteur du projet a téléchargé les fichiers et les a déposés.
+
+Les tests 2 (DRB1\*11:04) et 3 (DQA1\*03:01) ont donc un chiffre de DecodeME. Mais le plan ne les lit que sur une
+imputation HLA commune aux cas et aux témoins ; or les cas sont imputés par DecodeME et les témoins par la UK Biobank,
+puis fusionnés. Les deux tests restent « non lus », leurs chiffres rapportés comme constats « à confirmer ».
+Détail dans [RESULTATS.md](RESULTATS.md), section 2. La voie 2 du plan (attendre une imputation commune) reste la seule
+qui lèverait la réserve ; les méthodes de la prépublication laissent penser qu'elle ne viendra pas sous cette forme,
+la UK Biobank ne partageant que ses propres imputations HLA.
