@@ -3,6 +3,17 @@
 Une entrée par décision : ce qui a été choisi, pourquoi, et ce qui a été écarté.
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-02 — Essai AER002 lu, et une synthèse d'ensemble
+
+**Fait.** L'essai AER002 (anticorps monoclonal anti-SARS-CoV-2, Nature Communications 2026, PMID 42957665) est lu en résumé :
+négatif sur son critère principal, comme RECOVER-VITAL. Les deux visent la persistance virale. Note ajoutée au journal de H4.
+
+**Fait.** Une synthèse d'ensemble est déposée (`SYNTHESE.md`) : état du projet et conclusions tempérées, en langage simple,
+pour un lecteur qui n'a pas suivi le détail. Le fait le plus ferme reste négatif (deux essais sur la persistance) ;
+les pistes prometteuses viennent d'une seule équipe ; la règle écrite d'avance nous a souvent fait conclure moins.
+
+**Embargo.** Une étude non publiée de l'auteur de P17 existe ; elle reste sous embargo, rien n'en est lu ni porté au dépôt.
+
 ## 2026-12-02 — P16 : les chiffres HLA de DecodeME arrivent, mais la règle les retient
 
 **Fait.** Chris Ponting a renvoyé au tableau S7 de la prépublication DecodeME. Le porteur du projet a déposé les annexes
