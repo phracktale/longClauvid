@@ -77,7 +77,9 @@ Une absence de réponse se constate à partir du 2027-01-22.
 3. **Instruire les trois pistes promues.** Les plans sont déposés, et les tests sur fichiers publics sont faits.
    Le porteur du projet a décidé le 2026-11-22 : l'appui de 2019 est retiré de P15, P17 reste au registre,
    les quatre lettres partent après fusion. Elles sont parties le même jour (`DEMANDES.md` de P15, P16 et P17).
-   Reste à lire les tests 2 à 4 de P16 quand les équipes auront répondu, et la réponse des auteurs de 2019 pour P15.
+   Pour P16 : Chris Ponting a renvoyé au tableau S7 (2026-12-02) ; les tests 2 et 3 ont un chiffre mais restent « non lus »,
+   l'imputation HLA n'étant pas commune aux cas et aux témoins (`analyses/P16/RESULTATS.md`). Le test 4 (23andMe) attend une réponse.
+   Reste la réponse des auteurs de 2019 pour P15.
    Pour DecodeME, la demande d'accès n'est pas ouverte au projet : elle exige un demandeur employé par un établissement
    de recherche (lu le 2026-11-23, `analyses/P16/DEMANDES.md`). La même lettre est partie le 2026-11-23
    à l'auteur correspondant de la prépublication.

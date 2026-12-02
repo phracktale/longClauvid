@@ -225,9 +225,13 @@ avant la mononucléose, et que la cohorte nommée pour le test compte 49 cas pou
 
 **Titres réécrits.** Le titre de B005 disait « du même type que dans les synucléinopathies » ; celui de B019 mettait
 l'IL-5 sur le même plan que l'IL-13. Avec l'accord du porteur du projet, les deux sont réécrits le 2026-11-24 ;
-l'ancien titre est gardé dans le champ `relecture.titre_initial` de chaque piste. Deux champs de B019 disent
-encore « valeurs de p non rapportées » et « nombre de cytokines non rapporté » : ils ne sont pas réécrits,
-la relecture les corrige dans son champ.
+l'ancien titre est gardé dans le champ `relecture.titre_initial` de chaque piste.
+
+**Champs réécrits (2026-12-02).** À la demande du porteur du projet, les champs déposés devenus faux ou trompeurs
+après la lecture des articles sont réécrits, le texte initial gardé dans `relecture.champs_reecrits`. Pour B019 :
+`solidite_statistique` (qui disait « valeurs de p non rapportées ») et `risques` (« nombre de cytokines non rapporté »),
+tous deux démentis par l'article lu en entier, et l'`enonce`, qui mettait l'IL-5 au même rang que l'IL-13. Pour B005 :
+l'`enonce`, recentré sur la noradrénaline, et `risques`, où « médicaments non arrêtés » était inexact.
 
 ## B005 : la comparaison de 2026 refaite sur ses données publiques
 

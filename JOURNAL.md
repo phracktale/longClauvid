@@ -3,6 +3,29 @@
 Une entrée par décision : ce qui a été choisi, pourquoi, et ce qui a été écarté.
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-02 — P16 : les chiffres HLA de DecodeME arrivent, mais la règle les retient
+
+**Fait.** Chris Ponting a renvoyé au tableau S7 de la prépublication DecodeME. Le porteur du projet a déposé les annexes
+(medRxiv refuse les programmes). Les tests 2 et 3 ont un chiffre : DRB1*11:04 rapport de cotes 1,04 (p = 0,48) ;
+DQA1*03:01 rapport de cotes 0,95 (p = 0,0017), dans le sens attendu et significatif.
+
+**Choix.** Les deux tests restent « non lus ». Le plan ne les lit que sur une imputation HLA commune aux cas et aux
+témoins ; la prépublication impute les cas par DecodeME et prend les témoins de la UK Biobank, puis fusionne. C'est
+« l'analyse actuelle » que le plan range en « à confirmer ». La règle, écrite avant les chiffres, retient donc un test
+(le 3) qui serait autrement passé. Statut et niveau de P16 inchangés. Écarté : compter le test 3 comme passé au motif
+que les analyses de sensibilité des auteurs sont rassurantes — cela reviendrait à changer la règle après coup.
+
+## 2026-12-02 — B019 et B005 : champs déposés réécrits après lecture des articles
+
+**Fait.** À la demande du porteur du projet, les champs déposés devenus faux après la lecture des articles sont réécrits.
+B019 : `solidite_statistique` (ne disait plus vrai avec « valeurs de p non rapportées »), `risques` (« nombre de cytokines
+non rapporté », faux) et l'`enonce` (l'IL-5 n'est qu'en tendance, pas au même rang que l'IL-13). B005 : l'`enonce`,
+recentré sur la noradrénaline avec la lecture « synucléine » reléguée au second plan, et `risques` (« médicaments non
+arrêtés » était inexact).
+
+**Choix.** Le texte initial de chaque champ est gardé dans `relecture.champs_reecrits`, comme le titre l'était dans
+`titre_initial`. Écarté : effacer l'ancien texte, ce qui ferait perdre la trace de ce qui avait été déposé.
+
 ## 2026-11-24 — B005 : la comparaison de 2026 refaite sur les données publiques des auteurs
 
 **Fait.** Les auteurs publient leurs données individuelles avec leur code. Le plan a été déposé avant tout calcul

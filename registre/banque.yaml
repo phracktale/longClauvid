@@ -544,11 +544,13 @@
     la dopamine y est normale
   domaine_source: Maladie de Parkinson, atrophie multisystématisée, insuffisance autonome pure
   processus_commun: Taux de DOPA, de DOPAC et de DHPG dans le liquide céphalo-rachidien
-  enonce: 'Le déficit central en catécholamines mesuré au NIH dans l''EM/SFC post-infectieuse et le neuro-COVID
-    long serait un trait stable de la maladie, et non un hasard de petite série. Deux lectures s''opposent : un
-    frein fonctionnel, ou un début d''agrégation de l''alpha-synucléine comme dans la maladie de Parkinson. Si la
-    seconde est vraie, le test d''amplification de l''alpha-synucléine est plus souvent positif chez les patients
-    que chez les témoins.'
+  enonce: 'Un déficit de la voie centrale de la noradrénaline, mesuré au NIH dans l''EM/SFC post-infectieuse et
+    le neuro-COVID long, serait un trait de la maladie et non un hasard de petite série. Refait sur les données
+    publiques de l''étude de 2026, l''écart tient après ajustement sur l''âge et le sexe (analyses/banque/B005/)
+    ; la voie de la dopamine y est normale. Une lecture secondaire, ni testée ni écartée, y verrait un début d''agrégation
+    de l''alpha-synucléine comme dans la maladie de Parkinson : si elle est vraie, le test d''amplification de l''alpha-synucléine
+    est plus souvent positif chez les patients que chez les témoins. L''hypothèse est réfutée si les catéchols sont
+    normaux dans une cohorte indépendante.'
   pourquoi_inexploree: 'Europe PMC, « catechol OR catechols OR DOPAC OR DHPG OR droxidopa » avec les termes EM/SFC
     ou COVID long : 13 résultats. Deux études de mesure, de la même équipe du NIH : 16 patients EM/SFC et 21 témoins
     (2024), puis 7 patients neuro-COVID long revus après un an (2024). Aucune réplication indépendante trouvée.
@@ -562,13 +564,14 @@
     positif que chez les témoins.
   donnees_existantes: Liquide céphalo-rachidien des deux études du NIH (Walitt 2024 ; Goldstein 2024) et de 34 patients
     EM/SFC ponctionnés (Jolley 2026). La conservation de ces prélèvements est à confirmer.
-  risques: 'Très petits effectifs, une seule équipe, et de nombreuses comparaisons dans l''étude d''origine. La
-    norépinéphrine et la dopamine elles-mêmes ne différaient pas entre patients et témoins. Dans l''étude pilote
-    sur la muqueuse olfactive, la positivité du test suivait la perte d''odorat, pas les signes moteurs ou cognitifs,
-    et sa portée est inconnue selon ses auteurs. La droxidopa est un médicament à risque, qui agit sur la pression
-    artérielle ; son seul essai dans le syndrome de fatigue chronique n''a rien pu montrer. Relecture du 2026-11-22,
-    grille statistique : doutes aux questions 2, 3, 4, 6, 7 et 10. Seize patients, une seule institution, des médicaments
-    non arrêtés ; le test proposé n''a ni seuil ni liquide céphalo-rachidien confirmé.'
+  risques: 'Très petits effectifs, une seule équipe, de nombreuses comparaisons sans correction. La noradrénaline
+    et la dopamine elles-mêmes ne diffèrent pas entre patients et témoins : l''écart tient à l''indice, porté par
+    le MHPG et le DHPG. Dans l''étude pilote sur la muqueuse olfactive, la positivité du test de la synucléine suivait
+    la perte d''odorat, pas les signes moteurs ou cognitifs, et sa portée est inconnue selon ses auteurs. La droxidopa
+    est un médicament à risque, qui agit sur la pression artérielle ; son seul essai dans le syndrome de fatigue
+    chronique n''a rien pu montrer. Relecture du 2026-11-22, grille statistique : doutes aux questions 2, 3, 4,
+    6, 7 et 10. Seize patients EM/SFC, une seule institution ; dix patients prenaient un médicament agissant sur
+    la noradrénaline, de groupe inconnu. Le test proposé reste à écrire avec un seuil et une cohorte hors du NIH.'
   niveau: C
   sources:
   - titre: Deep phenotyping of post-infectious myalgic encephalomyelitis/chronic fatigue syndrome, Nature Communications
@@ -749,6 +752,30 @@
         hors plan, l''écart du COVID long frôle zéro : c''est le moins net des deux.'
       suite: 'Résultat descriptif, sur les mêmes patients et la même équipe : ce n''est pas une réplication. Statut
         et niveau inchangés.'
+    champs_reecrits:
+    - champ: enonce
+      date: '2026-12-02'
+      motif: L'énoncé posait les deux lectures (frein fonctionnel ou synucléine) à égalité et parlait d'un « déficit
+        en catécholamines » ; les lectures de 2024 et 2026 et la réanalyse recentrent le signal sur la noradrénaline,
+        la lecture « synucléine » restant secondaire et non testée.
+      texte_initial: 'Le déficit central en catécholamines mesuré au NIH dans l''EM/SFC post-infectieuse et le neuro-COVID
+        long serait un trait stable de la maladie, et non un hasard de petite série. Deux lectures s''opposent :
+        un frein fonctionnel, ou un début d''agrégation de l''alpha-synucléine comme dans la maladie de Parkinson.
+        Si la seconde est vraie, le test d''amplification de l''alpha-synucléine est plus souvent positif chez les
+        patients que chez les témoins.'
+    - champ: risques
+      date: '2026-12-02'
+      motif: 'Les risques disaient « des médicaments non arrêtés », inexact : en 2024 les médicaments gênants ont
+        été arrêtés, et en 2026 dix patients en prenaient, de groupe inconnu. Ajout du fait que l''écart tient à
+        l''indice.'
+      texte_initial: 'Très petits effectifs, une seule équipe, et de nombreuses comparaisons dans l''étude d''origine.
+        La norépinéphrine et la dopamine elles-mêmes ne différaient pas entre patients et témoins. Dans l''étude
+        pilote sur la muqueuse olfactive, la positivité du test suivait la perte d''odorat, pas les signes moteurs
+        ou cognitifs, et sa portée est inconnue selon ses auteurs. La droxidopa est un médicament à risque, qui
+        agit sur la pression artérielle ; son seul essai dans le syndrome de fatigue chronique n''a rien pu montrer.
+        Relecture du 2026-11-22, grille statistique : doutes aux questions 2, 3, 4, 6, 7 et 10. Seize patients,
+        une seule institution, des médicaments non arrêtés ; le test proposé n''a ni seuil ni liquide céphalo-rachidien
+        confirmé.'
 - id: B006
   titre: Des auto-anticorps contre la sélénoprotéine P privent les tissus de sélénium et freinent l'activation de
     l'hormone thyroïdienne
@@ -2224,9 +2251,10 @@
     5 n'est basse qu'en tendance
   domaine_source: Cohorte prospective d'étudiants, avec prise de sang avant la maladie
   processus_commun: Cytokines de type 2 (IL-5, IL-13) basses avant l'infection
-  enonce: Un tonus bas des cytokines de type 2, mesuré avant l'infection, prédispose à une forme sévère de fatigue
-    post-infectieuse. L'hypothèse prédit le même écart, dans le même sens, avant d'autres infections que la mononucléose.
-    Elle est réfutée si l'IL-5 et l'IL-13 d'avant l'infection ne diffèrent pas dans une seconde cohorte.
+  enonce: Un tonus bas de certaines cytokines, mesuré avant l'infection, prédispose à une forme sévère de fatigue
+    post-infectieuse. Avant la mononucléose, l'IL-13 et l'IL-6 sont plus basses chez les futurs malades sévères
+    ; l'IL-5 ne l'est qu'en tendance. L'hypothèse prédit le même écart, dans le même sens, avant d'autres infections
+    que la mononucléose. Elle est réfutée si l'IL-13 d'avant l'infection ne diffère pas dans une seconde cohorte.
   pourquoi_inexploree: 'Recherches du 2026-11-22 : « IL-13 IL-5 low before infection predicts long COVID chronic
     fatigue prospective pre-illness cytokines replication ». Trouvé : les articles de l''équipe d''origine, et une
     étude de jumeaux britanniques limitée à l''IL-6. Aucune réplication de l''IL-5 ou de l''IL-13 d''avant la maladie
@@ -2239,20 +2267,23 @@
     0,8.'
   donnees_existantes: 'TwinsUK : plasma d''avant la pandémie et panel de protéines de l''inflammation (présence
     de l''IL-5 et de l''IL-13 à vérifier) ; UK Biobank, protéomique, à vérifier'
-  risques: 'Très petit groupe : 18 formes sévères. Nombre de cytokines testées non rapporté, et aucune correction
-    pour comparaisons multiples mentionnée. La fiabilité du dosage à des taux bas est à vérifier pour la méthode
-    employée. Résultat croisé à connaître : chez les jumeaux britanniques, l''IL-6 d''avant la pandémie ne prédit
-    pas la fatigue après le COVID-19, et l''étude d''origine trouve une IL-6 basse, non haute. Étudiants jeunes
-    : généralisation incertaine. Relecture du 2026-11-22, grille statistique : doutes aux questions 2, 3, 4, 7 et
-    10. Dix-huit personnes portent le signal, dans un sous-groupe choisi après coup ; le signal est fragile.'
+  risques: 'Très petit groupe : 18 formes sévères. Seize cytokines dosées, sans correction pour comparaisons multiples
+    (le seuil de 0,01 que les auteurs se donnent pour les questionnaires n''est pas appliqué aux cytokines). La
+    fiabilité du dosage à des taux bas est à vérifier pour la méthode employée. Résultat croisé à connaître : chez
+    les jumeaux britanniques, l''IL-6 d''avant la pandémie ne prédit pas la fatigue après le COVID-19, et l''étude
+    d''origine trouve une IL-6 basse, non haute. Le groupe sévère avait déjà plus de symptômes avant la mononucléose.
+    Étudiants jeunes : généralisation incertaine. Relecture du 2026-11-22, grille statistique : doutes aux questions
+    2, 3, 4, 7 et 10. Dix-huit personnes portent le signal, dans un sous-groupe choisi après coup ; le signal est
+    fragile.'
   niveau: C
   solidite_statistique: '4 501 étudiants suivis ; 238 mononucléoses (5,3 %) ; 55 EM/SFC à six mois (23 %). Comparaison
-    de départ : 18 formes sévères contre 58 rétablis. IL-5 et IL-13 plus basses avant la maladie ; moyennes, tailles
-    d''effet et valeurs de p non rapportées dans les textes lus. Modèle de prédiction : aire sous la courbe 0,795
-    (0,669–0,921), sans validation externe. Calcul Python (test t bilatéral, puissance 80 %) : avec 18 et 58 personnes,
-    seul un écart standardisé d''au moins 0,77 est détectable ; 0,89 après correction sur trois cytokines ; 1,01
-    sur dix. Un écart observé dans ces conditions est donc probablement surestimé. Une seule équipe. Biais principal
-    : comparaisons multiples sur un petit effectif.'
+    de départ : 18 formes sévères contre 58 rétablis, sur seize cytokines dosées. Avant la maladie, l''IL-13 est
+    plus basse (p < 0,01) et l''IL-6 plus basse (p = 0,01) ; l''IL-5 n''est qu''en tendance (p = 0,02). Aucune correction
+    pour comparaisons multiples ; moyennes et tailles d''effet non rapportées. Les auteurs jugent les écarts modestes.
+    Modèle de prédiction : aire sous la courbe 0,795 (0,669–0,921), sans validation externe. Calcul Python (test
+    t bilatéral, puissance 80 %) : avec 18 et 58 personnes, seul un écart standardisé d''au moins 0,77 est détectable
+    ; 0,89 après correction sur trois cytokines ; 1,01 sur dix. Un écart observé dans ces conditions est donc probablement
+    surestimé. Une seule équipe. Biais principal : comparaisons multiples sur un petit effectif.'
   sources:
   - titre: 'Risks for developing ME/CFS in college students following infectious mononucleosis: a prospective cohort
       study (Clinical Infectious Diseases, DOI 10.1093/cid/ciaa1886), résumé (texte intégral lu le 2026-11-24 sur
@@ -2365,6 +2396,37 @@
       date: '2026-11-24'
       titre: Des taux bas d'interleukines 5 et 13 avant une mononucléose précèdent l'EM/SFC sévère
       motif: 'Titre réécrit avec l''accord du porteur du projet : il disait plus que les sources lues en entier.'
+    champs_reecrits:
+    - champ: solidite_statistique
+      date: '2026-12-02'
+      motif: 'L''article de 2021, lu en entier le 2026-11-24, rapporte les valeurs de p et liste seize cytokines
+        : « moyennes, tailles d''effet et valeurs de p non rapportées » était devenu faux.'
+      texte_initial: '4 501 étudiants suivis ; 238 mononucléoses (5,3 %) ; 55 EM/SFC à six mois (23 %). Comparaison
+        de départ : 18 formes sévères contre 58 rétablis. IL-5 et IL-13 plus basses avant la maladie ; moyennes,
+        tailles d''effet et valeurs de p non rapportées dans les textes lus. Modèle de prédiction : aire sous la
+        courbe 0,795 (0,669–0,921), sans validation externe. Calcul Python (test t bilatéral, puissance 80 %) :
+        avec 18 et 58 personnes, seul un écart standardisé d''au moins 0,77 est détectable ; 0,89 après correction
+        sur trois cytokines ; 1,01 sur dix. Un écart observé dans ces conditions est donc probablement surestimé.
+        Une seule équipe. Biais principal : comparaisons multiples sur un petit effectif.'
+    - champ: risques
+      date: '2026-12-02'
+      motif: '« Nombre de cytokines testées non rapporté, et aucune correction mentionnée » était faux après lecture
+        : seize cytokines sont listées, sans correction.'
+      texte_initial: 'Très petit groupe : 18 formes sévères. Nombre de cytokines testées non rapporté, et aucune
+        correction pour comparaisons multiples mentionnée. La fiabilité du dosage à des taux bas est à vérifier
+        pour la méthode employée. Résultat croisé à connaître : chez les jumeaux britanniques, l''IL-6 d''avant
+        la pandémie ne prédit pas la fatigue après le COVID-19, et l''étude d''origine trouve une IL-6 basse, non
+        haute. Étudiants jeunes : généralisation incertaine. Relecture du 2026-11-22, grille statistique : doutes
+        aux questions 2, 3, 4, 7 et 10. Dix-huit personnes portent le signal, dans un sous-groupe choisi après coup
+        ; le signal est fragile.'
+    - champ: enonce
+      date: '2026-12-02'
+      motif: L'énoncé mettait l'IL-5 sur le même plan que l'IL-13 ; l'article lu en entier donne l'IL-13 et l'IL-6
+        au seuil, l'IL-5 en tendance seulement.
+      texte_initial: Un tonus bas des cytokines de type 2, mesuré avant l'infection, prédispose à une forme sévère
+        de fatigue post-infectieuse. L'hypothèse prédit le même écart, dans le même sens, avant d'autres infections
+        que la mononucléose. Elle est réfutée si l'IL-5 et l'IL-13 d'avant l'infection ne diffèrent pas dans une
+        seconde cohorte.
 - id: B020
   titre: Un nombre de copies d'ADN mitochondrial génétiquement plus élevé est associé à moins d'EM/SFC
   domaine_source: Randomisation mendélienne sur les statistiques résumées de DecodeME
