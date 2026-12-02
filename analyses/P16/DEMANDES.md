@@ -110,3 +110,7 @@ puis fusionnés. Les deux tests restent « non lus », leurs chiffres rapportés
 Détail dans [RESULTATS.md](RESULTATS.md), section 2. La voie 2 du plan (attendre une imputation commune) reste la seule
 qui lèverait la réserve ; les méthodes de la prépublication laissent penser qu'elle ne viendra pas sous cette forme,
 la UK Biobank ne partageant que ses propres imputations HLA.
+
+**Remerciement envoyé le 2026-12-02**, dans le même fil : les deux allèles du tableau S7 sont consignés « à confirmer »,
+l'imputation HLA n'étant pas commune aux cas et aux témoins ; proposition de revisiter si une analyse à imputation
+commune paraît. Lien vers le plan public donné dans le message.
