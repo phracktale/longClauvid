@@ -3,6 +3,17 @@
 Une entrée par décision : ce qui a été choisi, pourquoi, et ce qui a été écarté.
 Les entrées les plus récentes sont en haut.
 
+## 2026-12-02 — B019 et B005 : champs déposés réécrits après lecture des articles
+
+**Fait.** À la demande du porteur du projet, les champs déposés devenus faux après la lecture des articles sont réécrits.
+B019 : `solidite_statistique` (ne disait plus vrai avec « valeurs de p non rapportées »), `risques` (« nombre de cytokines
+non rapporté », faux) et l'`enonce` (l'IL-5 n'est qu'en tendance, pas au même rang que l'IL-13). B005 : l'`enonce`,
+recentré sur la noradrénaline avec la lecture « synucléine » reléguée au second plan, et `risques` (« médicaments non
+arrêtés » était inexact).
+
+**Choix.** Le texte initial de chaque champ est gardé dans `relecture.champs_reecrits`, comme le titre l'était dans
+`titre_initial`. Écarté : effacer l'ancien texte, ce qui ferait perdre la trace de ce qui avait été déposé.
+
 ## 2026-11-24 — B005 : la comparaison de 2026 refaite sur les données publiques des auteurs
 
 **Fait.** Les auteurs publient leurs données individuelles avec leur code. Le plan a été déposé avant tout calcul
