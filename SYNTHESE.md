@@ -93,10 +93,12 @@ résiduel, par ces moyens et ces durées, soulage les symptômes. (`registre/hyp
 
 ## Les échanges avec les auteurs
 
-Dix-huit lettres, parties de la boîte du projet après relecture, signées du porteur du projet. Réponses sur le fond :
-Dr Miwa (a envoyé son article), l'équipe Brave-LC (a confirmé une visite après traitement), Chris Ponting (a renvoyé au
-tableau S7 de DecodeME), Travis Craddock (règles du modèle), Michael Peluso (réponse automatique ; son essai est depuis
-paru), et l'auteur de P17 (sous embargo). Tout est consigné dans les `DEMANDES.md` de chaque dossier.
+Dix-huit lettres, parties de la boîte du projet après relecture, signées du porteur du projet. Réponses sur le fond,
+désignées par leur rôle : l'auteur d'une étude de 2017 sur l'EM/SFC a envoyé son article ; une équipe d'essai a confirmé
+une visite après traitement ; l'auteur correspondant de DecodeME a renvoyé au tableau S7 ; l'auteur d'un modèle logique
+a précisé ses règles de simulation ; l'investigateur d'un essai récent a répondu par un message automatique, son essai
+étant depuis paru ; l'auteur d'une piste promue a répondu sous embargo. Le détail, et les noms publics des articles cités,
+sont dans les `DEMANDES.md` de chaque dossier.
 
 ## La cartographie
 
